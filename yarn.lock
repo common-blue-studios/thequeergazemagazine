@@ -3161,11 +3161,11 @@ __metadata:
   linkType: hard
 
 "framer-motion@npm:^12.4.3":
-  version: 12.4.3
-  resolution: "framer-motion@npm:12.4.3"
+  version: 12.6.3
+  resolution: "framer-motion@npm:12.6.3"
   dependencies:
-    motion-dom: ^12.0.0
-    motion-utils: ^12.0.0
+    motion-dom: ^12.6.3
+    motion-utils: ^12.6.3
     tslib: ^2.4.0
   peerDependencies:
     "@emotion/is-prop-valid": "*"
@@ -3178,7 +3178,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: fb1fd409cd54b00945d0a9d199126810694b6d4347a893f95fc770a96e8fd06ae315677c984b66badc05c2244f85a326c5914e8af0088566429e928665e98e0e
+  checksum: 6e64166bbef6810f933f5ed4a0c40457b16bd8ef9c9fb4746aa5bf5303ab7b79475144e8b03b9388bbdab3291316a43fa749171c5fe85d98a6839e44a27bfaae
   languageName: node
   linkType: hard
 
@@ -4720,19 +4720,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:^12.0.0":
-  version: 12.0.0
-  resolution: "motion-dom@npm:12.0.0"
+"motion-dom@npm:^12.6.3":
+  version: 12.6.3
+  resolution: "motion-dom@npm:12.6.3"
   dependencies:
-    motion-utils: ^12.0.0
-  checksum: 58b6c7e678ac29b0d68b966e3e5879d2b3cc6b85ad4e3d141013e44666919669c42e9344508f91a4d35c3c6ddb71660a92a04414998046d10c2309bb630ebeb0
+    motion-utils: ^12.6.3
+  checksum: f0b8c55bbd966f128834d53d39d1130cdde4b4902d94f71b2b3ffeba368034acee664b9fdba9f42e3448ff949bd9b3e53ff008328bda991dfee8d2ad92ec4a29
   languageName: node
   linkType: hard
 
-"motion-utils@npm:^12.0.0":
-  version: 12.0.0
-  resolution: "motion-utils@npm:12.0.0"
-  checksum: 0b6ad4e10206e32a27fdd857df61ffdf929390eebda1d4832f6c85776677c7f8decdaf0f1eea10aa19e202f43a828bb32cade6e74a55ce7aec9d0c3fbd20dcf4
+"motion-utils@npm:^12.6.3":
+  version: 12.6.3
+  resolution: "motion-utils@npm:12.6.3"
+  checksum: 09eebcd883566f706de7f5a7402d6f0a1ad7a5af526903abd8b1f8024728f2720308a1409319938dd2dad875cfd4e520cfb2a9754aa3b6a64597e9e66ef6273b
   languageName: node
   linkType: hard
 
